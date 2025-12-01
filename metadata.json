@@ -1,0 +1,5 @@
+{
+  "name": "SQLite Explorer",
+  "description": "A powerful, client-side SQLite database viewer and analyzer. No server uploads required; processes files locally using WebAssembly.",
+  "requestFramePermissions": []
+}
