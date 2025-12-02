@@ -1,4 +1,4 @@
-import { QueryResult, TableInfo } from '../types';
+import { QueryResult, TableInfo, ColumnInfo } from '../types';
 
 let dbInstance: any = null;
 
@@ -42,6 +42,23 @@ export const getTables = (): TableInfo[] => {
   });
 
   return tables;
+};
+
+export const getTableSchema = (tableName: string): ColumnInfo[] => {
+  if (!dbInstance) return [];
+  try {
+    const result = dbInstance.exec(`PRAGMA table_info("${tableName}")`);
+    if (result.length === 0) return [];
+    
+    // PRAGMA table_info returns: cid, name, type, notnull, dflt_value, pk
+    return result[0].values.map((row: any[]) => ({
+      name: row[1] as string,
+      type: row[2] as string
+    }));
+  } catch (e) {
+    console.error(`Error getting schema for ${tableName}`, e);
+    return [];
+  }
 };
 
 export const executeQuery = (sql: string): QueryResult | null => {

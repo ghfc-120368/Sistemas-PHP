@@ -1,5 +1,5 @@
 {
-  "name": "SQLite Explorer",
-  "description": "A powerful, client-side SQLite database viewer and analyzer. No server uploads required; processes files locally using WebAssembly.",
+  "name": "Explorador SQLite",
+  "description": "Um poderoso visualizador e analisador de banco de dados SQLite do lado do cliente. Nenhum upload para servidor é necessário; processa arquivos localmente usando WebAssembly.",
   "requestFramePermissions": []
 }

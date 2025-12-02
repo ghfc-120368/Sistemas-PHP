@@ -64,11 +64,11 @@ export const FileUpload: React.FC<FileUploadProps> = ({ onFileLoaded, isLoading 
         </div>
         
         <h2 className="text-xl font-semibold text-slate-800 mb-2">
-          {isLoading ? 'Processing Database...' : 'Select SQLite File'}
+          {isLoading ? 'Processando Banco de Dados...' : 'Selecione o Arquivo SQLite'}
         </h2>
         
         <p className="text-slate-500 text-center mb-6">
-          Drag and drop your .sqlite, .db, or .sqlite3 file here, <br/> or click to browse.
+          Arraste e solte seu arquivo .sqlite, .db ou .sqlite3 aqui, <br/> ou clique para procurar.
         </p>
 
         <input 
@@ -83,11 +83,11 @@ export const FileUpload: React.FC<FileUploadProps> = ({ onFileLoaded, isLoading 
           htmlFor="file-upload"
           className="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg cursor-pointer transition-colors"
         >
-          Browse Files
+          Procurar Arquivos
         </label>
         
-        <p className="mt-8 text-xs text-slate-400">
-          Files are processed locally in your browser. No data is sent to any server.
+        <p className="mt-8 text-xs text-slate-400 text-center">
+          Os arquivos são processados localmente no seu navegador.<br/>Nenhum dado é enviado para servidores externos.
         </p>
       </div>
     </div>
